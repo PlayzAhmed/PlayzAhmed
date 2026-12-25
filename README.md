@@ -1,5 +1,5 @@
 <h2 align="center">Hi, I'm Ahmed Ismail 👋</h2>
-<p align="center"><img src="./assets/ai.svg" height="22" align="absmiddle" alt="Aspiring AI Engineer" /> · <img src="./assets/isef.svg" height="22" align="absmiddle" alt="ISEF Finalist" /> · <img src="./assets/cp.svg" height="22" align="absmiddle" alt="Competitive Programmer" /><br/>CIS Student @ EUI · Former Head of Remote Education @ A2SV</p>
+<p align="center"><img src="./assets/subtitle.svg" height="24" alt="Aspiring AI Engineer · ISEF Finalist · Competitive Programmer" /><br/>CIS Student @ EUI · Former Head of Remote Education @ A2SV</p>
 
 <p align="center"><a href="https://www.linkedin.com/in/ahmedismail08/" target="_blank"><img src="./assets/linkedin.svg" width="24" height="24" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://codeforces.com/profile/AhmedIsmail" target="_blank"><img src="./assets/codeforces.svg" width="24" height="24" alt="Codeforces" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/PlayzAhmed/" target="_blank"><img src="./assets/leetcode.svg" width="24" height="24" alt="LeetCode" /></a></p>
 
