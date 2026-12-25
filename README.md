@@ -1,4 +1,4 @@
-<h2 align="center">Hi, I'm Ahmed Ismail 👋</h2>
+<h2 align="center">Hi, I'm Ahmed Ismail</h2>
 <p align="center">
   <b>Aspiring AI Engineer</b> · <b>ISEF Finalist</b> · <b>Competitive Programmer</b><br/>
   CS Student @ EUI · Former Head of Remote Ed @ A2SV
@@ -8,27 +8,27 @@
 
 ---
 
-### 🧠 About & Highlights
-- 🏆 **ISEF Finalist** — Built **Signify**, an AI-powered sign language translator.
-- 👨‍🏫 **Former Head of Remote Education @ A2SV** — Taught advanced Data Structures & Algorithms to university students.
-- 🌍 **Community Builder** — Founded a high school STEM community to mentor students in programming & competitions.
-- 🤖 **Early Builder** — Started out building custom **Discord bots** and automation tools.
-- 🎯 **Current Focus** — Diving deep into **AI / Machine Learning** and grinding **Competitive Programming**.
+### About & Highlights
+- **ISEF Finalist** — Built **Signify**, an AI-powered sign language translator.
+- **Former Head of Remote Education @ A2SV** — Taught advanced Data Structures & Algorithms to university students.
+- **Community Builder** — Founded a high school STEM community to mentor students in programming & competitions.
+- **Early Builder** — Started out building custom **Discord bots** and automation tools.
+- **Current Focus** — Diving deep into **AI / Machine Learning** and grinding **Competitive Programming**.
 
 ---
 
-### 🔨 Currently Building
+### Currently Building
 - **Sudoku Engine & Solver** — C++ desktop game & logical solver using `O(1)` bitmask optimization (`C++`, `raylib`).
 - **MyCar** — Mobile app & admin dashboard with WhatsApp OTP verification (`Flutter`, `Next.js`, `Firebase`).
 
 ---
 
-### ⚡ Competitive Programming
+### Competitive Programming
 <div align="center"><a href="https://codeforces.com/profile/AhmedIsmail"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=AhmedIsmail&theme=tokyonight" height="165" alt="Codeforces Stats" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/PlayzAhmed/"><img src="https://leetcard.jacoblin.cool/PlayzAhmed?theme=dark&font=JetBrains%20Mono" height="165" alt="LeetCode Stats" /></a></div>
 
 ---
 
-### 📊 GitHub Activity
+### GitHub Activity
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=PlayzAhmed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
